@@ -1,0 +1,18 @@
+Welcome to the CakePhpEnv wiki!
+
+手順メモ
+
+    bundle install --path vendor/bundle
+
+    bundle exec knife solo init chef-repo
+
+
+    bundle exec knife cookbook create mysql_server -o site-cookbooks/
+    bundle exec knife cookbook create mysql_client -o site-cookbooks/
+    bundle exec knife cookbook create customphp -o site-cookbooks/
+    bundle exec knife cookbook create cakephp -o site-cookbooks/
+
+    bundle exec berks vendor cookbooks
+
+
+    vagrant reload --provision
