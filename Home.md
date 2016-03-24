@@ -21,3 +21,6 @@ CentOS
 
     systemctl start httpd
     systemctl enable httpd
+
+    sudo vi /etc/firewalld/zones/public.xml
+    <service name = "http"/>を追加    
