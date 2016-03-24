@@ -23,6 +23,8 @@ CentOS
     systemctl enable httpd
 
     sudo vi /etc/httpd/conf/httpd.conf
+    ・DocumentRootの変更
+    ・<Directory "/var/www">の変更
 
     sudo vi /etc/firewalld/zones/public.xml
     <service name = "http"/>を追加    
