@@ -16,3 +16,8 @@ Welcome to the CakePhpEnv wiki!
 
 
     vagrant reload --provision
+
+CentOS
+
+    systemctl start httpd
+    systemctl enable httpd
